@@ -44,7 +44,6 @@ import java.util.Map;
  * with OkHttp at arms length. By delegating to this class the Android HttpResponseCache class has
  * no knowledge of OkHttp internal classes at class resolution time and there are no internal
  * classes appearing on method signatures.
- * @hide
  */
 @SystemApi(client = MODULE_LIBRARIES)
 @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -55,8 +54,6 @@ public final class AndroidResponseCacheAdapter {
 
     /**
      * Creates an instance from {@link CacheHolder}
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -69,8 +66,6 @@ public final class AndroidResponseCacheAdapter {
     /**
      * Returns the {@link CacheHolder} associated with this instance and can be used by OkHttp
      * internal code to obtain the underlying OkHttp Cache object.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -81,8 +76,6 @@ public final class AndroidResponseCacheAdapter {
     /**
      * Used to implement {@link java.net.ResponseCache#get(URI, String, Map)}. See that method for
      * details.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -99,8 +92,6 @@ public final class AndroidResponseCacheAdapter {
     /**
      * Used to implement {@link java.net.ResponseCache#put(URI, URLConnection)}. See that method for
      * details.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -123,8 +114,6 @@ public final class AndroidResponseCacheAdapter {
      * Returns the number of bytes currently being used to store the values in
      * this cache. This may be greater than the {@link #getMaxSize()} if a background
      * deletion is pending. IOException is thrown if the size cannot be determined.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -135,8 +124,6 @@ public final class AndroidResponseCacheAdapter {
     /**
      * Returns the maximum number of bytes that this cache should use to store
      * its data.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -148,8 +135,6 @@ public final class AndroidResponseCacheAdapter {
      * Force buffered operations to the filesystem. This ensures that responses
      * written to the cache will be available the next time the cache is opened,
      * even if this process is killed. IOException is thrown if the flush fails.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -160,8 +145,6 @@ public final class AndroidResponseCacheAdapter {
     /**
      * Returns the number of HTTP requests that required the network to either
      * supply a response or validate a locally cached response.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -173,8 +156,6 @@ public final class AndroidResponseCacheAdapter {
      * Returns the number of HTTP requests whose response was provided by the
      * cache. This may include conditional {@code GET} requests that were
      * validated over the network.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -186,8 +167,6 @@ public final class AndroidResponseCacheAdapter {
      * Returns the total number of HTTP requests that were made. This includes
      * both client requests and requests that were made on the client's behalf
      * to handle a redirects and retries.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -197,8 +176,6 @@ public final class AndroidResponseCacheAdapter {
 
     /**
      * Closes this cache. Stored values will remain on the filesystem.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
@@ -210,8 +187,6 @@ public final class AndroidResponseCacheAdapter {
      * Closes the cache and deletes all of its stored values. This will delete
      * all files in the cache directory including files that weren't created by
      * the cache.
-     *
-     * @hide
      */
     @SystemApi(client = MODULE_LIBRARIES)
     @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
