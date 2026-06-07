@@ -22,14 +22,11 @@ import java.util.List;
 
 /**
  * A domain name service that resolves IP addresses for host names.
- * @hide
  */
 public interface Dns {
     /**
      * Returns the IP addresses of {@code hostname}, in the order they should
      * be attempted.
-     *
-     * @hide
      */
     List<InetAddress> lookup(String hostname) throws UnknownHostException;
 }
