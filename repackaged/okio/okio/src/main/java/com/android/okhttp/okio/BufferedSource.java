@@ -24,8 +24,8 @@ import java.nio.charset.Charset;
  * A source that keeps a buffer internally so that callers can do small reads
  * without a performance penalty. It also allows clients to read ahead,
  * buffering as much as necessary before consuming input.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface BufferedSource extends Source {
   /** Returns this source's internal buffer. */
   Buffer buffer();

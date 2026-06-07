@@ -72,8 +72,8 @@ import static java.util.concurrent.TimeUnit.MILLISECONDS;
  * the smallest blast radius possible. If an HTTP/2 stream is active, canceling will cancel that
  * stream but not the other streams sharing its connection. But if the TLS handshake is still in
  * progress then canceling may break the entire connection.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class StreamAllocation {
   public final Address address;
   private final ConnectionPool connectionPool;

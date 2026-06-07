@@ -63,8 +63,8 @@ import java.net.Socket;
  * <p>Note that an allocation may be released before its stream is completed. This is intended to
  * make bookkeeping easier for the caller: releasing the allocation as soon as the terminal stream
  * has been found. But only complete the stream once its data stream has been exhausted.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Connection {
   /** Returns the route used by this connection. */
   Route getRoute();

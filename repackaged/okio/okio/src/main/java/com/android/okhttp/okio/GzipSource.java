@@ -24,8 +24,8 @@ import java.util.zip.Inflater;
 /**
  * A source that uses <a href="http://www.ietf.org/rfc/rfc1952.txt">GZIP</a> to
  * decompress data read from another source.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class GzipSource implements Source {
   private static final byte FHCRC = 1;
   private static final byte FEXTRA = 2;

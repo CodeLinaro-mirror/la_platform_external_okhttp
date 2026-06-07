@@ -24,9 +24,7 @@ import java.net.URL;
 import javax.net.ssl.HostnameVerifier;
 import javax.net.ssl.SSLSocketFactory;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class HttpsURLConnectionImpl extends DelegatingHttpsURLConnection {
   @android.compat.annotation.UnsupportedAppUsage
   private final HttpURLConnectionImpl delegate;

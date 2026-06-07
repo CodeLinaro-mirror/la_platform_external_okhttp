@@ -33,8 +33,8 @@ import java.util.concurrent.TimeUnit;
  * <p>Each dispatcher uses an {@link ExecutorService} to run calls internally. If you
  * supply your own executor, it should be able to run {@linkplain #getMaxRequests the
  * configured maximum} number of calls concurrently.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Dispatcher {
   private int maxRequests = 64;
   private int maxRequestsPerHost = 5;

@@ -35,8 +35,8 @@ import static com.android.okhttp.internal.Util.contains;
  *
  * <p>Use {@link Builder#allEnabledTlsVersions()} and {@link Builder#allEnabledCipherSuites} to
  * defer all feature selection to the underlying SSL socket.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class ConnectionSpec {
 
   // This is a subset of the cipher suites supported in Chrome 46, current as of 2015-11-05.
@@ -248,9 +248,7 @@ public final class ConnectionSpec {
         + ")";
   }
 
-  /**
-   * @hide This class is not part of the Android public SDK API
-   */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static final class Builder {
     private boolean tls;
     private String[] cipherSuites;

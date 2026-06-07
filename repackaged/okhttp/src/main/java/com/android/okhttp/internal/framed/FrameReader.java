@@ -23,8 +23,8 @@ import java.util.List;
 import com.android.okhttp.okio.BufferedSource;
 import com.android.okhttp.okio.ByteString;
 
-/** Reads transport frames for SPDY/3 or HTTP/2. 
- * @hide This class is not part of the Android public SDK API*/
+/** Reads transport frames for SPDY/3 or HTTP/2. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface FrameReader extends Closeable {
   void readConnectionPreface() throws IOException;
   boolean nextFrame(Handler handler) throws IOException;

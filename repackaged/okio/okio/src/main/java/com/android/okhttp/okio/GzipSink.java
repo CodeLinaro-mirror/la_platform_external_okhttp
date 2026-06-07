@@ -35,8 +35,8 @@ import static java.util.zip.Deflater.DEFAULT_COMPRESSION;
  * <p>This is equivalent to using {@link Deflater} with the sync flush option.
  * This class does not offer any partial flush mechanism. For best performance,
  * only call {@link #flush} when application behavior requires it.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class GzipSink implements Sink {
   /** Sink into which the GZIP format is written. */
   private final BufferedSink sink;

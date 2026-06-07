@@ -128,8 +128,8 @@ import com.android.okhttp.okio.Source;
  * <p>The {@link CacheControl} class can configure request caching directives and parse response
  * caching directives. It even offers convenient constants {@link CacheControl#FORCE_NETWORK} and
  * {@link CacheControl#FORCE_CACHE} that address the use cases above.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Cache {
   private static final int VERSION = 201105;
   private static final int ENTRY_METADATA = 0;

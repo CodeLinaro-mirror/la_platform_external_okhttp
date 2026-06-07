@@ -32,8 +32,8 @@ import java.util.Map;
 import com.android.okhttp.okio.Okio;
 import com.android.okhttp.okio.Sink;
 
-/** Adapts {@link ResponseCache} to {@link InternalCache}. 
- * @hide This class is not part of the Android public SDK API*/
+/** Adapts {@link ResponseCache} to {@link InternalCache}. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class CacheAdapter implements InternalCache {
   private final ResponseCache delegate;
 

@@ -21,8 +21,8 @@ import java.util.concurrent.TimeUnit;
 
 /**
  * A locally-originated ping.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Ping {
   private final CountDownLatch latch = new CountDownLatch(1);
   private long sent = -1;

@@ -28,8 +28,8 @@ import java.util.List;
  * addresses, or to force a specific known IP address.
  *
  * <p>Implementations of this interface must be safe for concurrent use.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Dns {
   /**
    * A DNS that uses {@link InetAddress#getAllByName} to ask the underlying operating system to

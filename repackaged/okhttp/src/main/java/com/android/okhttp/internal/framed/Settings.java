@@ -21,8 +21,8 @@ import java.util.Arrays;
 /**
  * Settings describe characteristics of the sending peer, which are used by the receiving peer.
  * Settings are {@link FramedConnection connection} scoped.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Settings {
   /**
    * From the SPDY/3 and HTTP/2 specs, the default initial window size for all

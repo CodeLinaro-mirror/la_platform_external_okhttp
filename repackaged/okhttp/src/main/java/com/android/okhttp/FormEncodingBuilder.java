@@ -21,8 +21,8 @@ import com.android.okhttp.okio.Buffer;
 /**
  * Fluent API to build <a href="http://www.w3.org/MarkUp/html-spec/html-spec_8.html#SEC8.2.1">HTML
  * 2.0</a>-compliant form data.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class FormEncodingBuilder {
   private static final MediaType CONTENT_TYPE =
       MediaType.parse("application/x-www-form-urlencoded");

@@ -23,8 +23,8 @@ import java.nio.charset.Charset;
 /**
  * A sink that keeps a buffer internally so that callers can do small writes
  * without a performance penalty.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface BufferedSink extends Sink {
   /** Returns this sink's internal buffer. */
   Buffer buffer();

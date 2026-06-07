@@ -35,8 +35,8 @@ import static com.android.okhttp.internal.Util.equal;
  *
  * <p>HTTP requests that share the same {@code Address} may also share the same
  * {@link Connection}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Address {
   final HttpUrl url;
   final Dns dns;

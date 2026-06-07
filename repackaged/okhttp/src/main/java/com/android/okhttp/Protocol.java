@@ -28,8 +28,8 @@ import java.io.IOException;
  * {@linkplain java.net.URI#getScheme() scheme} (http, https, etc.) of the URL, not
  * the protocol (http/1.1, spdy/3.1, etc.). OkHttp uses the word <i>protocol</i>
  * to identify how HTTP messages are framed.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public enum Protocol {
   /**
    * An obsolete plaintext framing that does not use persistent sockets by

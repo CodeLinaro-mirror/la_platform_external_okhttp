@@ -19,8 +19,8 @@ package com.android.okhttp.internal;
 
 /**
  * Runnable implementation which always sets its thread name.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class NamedRunnable implements Runnable {
   protected final String name;
 

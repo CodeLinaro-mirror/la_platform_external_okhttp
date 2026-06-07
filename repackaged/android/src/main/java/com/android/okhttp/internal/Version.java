@@ -18,9 +18,7 @@ package com.android.okhttp.internal;
 
 import android.compat.annotation.UnsupportedAppUsage;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Version {
   @UnsupportedAppUsage
   public static String userAgent() {

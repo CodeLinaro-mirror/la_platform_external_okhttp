@@ -26,8 +26,8 @@ import java.util.TimeZone;
 
 /**
  * Best-effort parser for HTTP dates.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class HttpDate {
 
   private static final TimeZone GMT = TimeZone.getTimeZone("GMT");

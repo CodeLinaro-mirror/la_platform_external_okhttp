@@ -6,8 +6,8 @@ import com.android.okhttp.Response;
 import java.io.IOException;
 import java.net.ProtocolException;
 
-/** An HTTP response status line like "HTTP/1.1 200 OK". 
- * @hide This class is not part of the Android public SDK API*/
+/** An HTTP response status line like "HTTP/1.1 200 OK". */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class StatusLine {
   /** Numeric status code, 307: Temporary Redirect. */
   public static final int HTTP_TEMP_REDIRECT = 307;

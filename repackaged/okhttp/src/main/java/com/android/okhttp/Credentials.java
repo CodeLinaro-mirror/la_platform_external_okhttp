@@ -19,8 +19,8 @@ package com.android.okhttp;
 import java.io.UnsupportedEncodingException;
 import com.android.okhttp.okio.ByteString;
 
-/** Factory for HTTP authorization credentials. 
- * @hide This class is not part of the Android public SDK API*/
+/** Factory for HTTP authorization credentials. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Credentials {
   private Credentials() {
   }

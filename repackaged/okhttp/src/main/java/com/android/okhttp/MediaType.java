@@ -24,8 +24,8 @@ import java.util.regex.Pattern;
 /**
  * An <a href="http://tools.ietf.org/html/rfc2045">RFC 2045</a> Media Type,
  * appropriate to describe the content type of an HTTP request or response body.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class MediaType {
   private static final String TOKEN = "([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)";
   private static final String QUOTED = "\"([^\"]*)\"";

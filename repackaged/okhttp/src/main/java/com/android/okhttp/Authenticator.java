@@ -21,8 +21,8 @@ import java.net.Proxy;
 
 /**
  * Responds to authentication challenges from the remote web or proxy server.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Authenticator {
   /**
    * Returns a request that includes a credential to satisfy an authentication

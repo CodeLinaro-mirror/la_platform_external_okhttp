@@ -84,8 +84,8 @@ import static java.util.concurrent.TimeUnit.MILLISECONDS;
  *
  * <p>The request and response may be served by the HTTP response cache, by the
  * network, or by both in the event of a conditional GET.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class HttpEngine {
   /**
    * How many redirects and auth challenges should we attempt? Chrome follows 21 redirects; Firefox,

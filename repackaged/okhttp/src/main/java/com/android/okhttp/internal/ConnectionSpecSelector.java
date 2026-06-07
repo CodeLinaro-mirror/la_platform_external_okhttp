@@ -34,8 +34,8 @@ import javax.net.ssl.SSLSocket;
  * Handles the connection spec fallback strategy: When a secure socket connection fails
  * due to a handshake / protocol problem the connection may be retried with different protocols.
  * Instances are stateful and should be created and used for a single connection attempt.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class ConnectionSpecSelector {
 
   private final List<ConnectionSpec> connectionSpecs;

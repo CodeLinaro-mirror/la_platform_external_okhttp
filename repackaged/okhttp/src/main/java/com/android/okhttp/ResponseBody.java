@@ -28,9 +28,7 @@ import com.android.okhttp.okio.BufferedSource;
 
 import static com.android.okhttp.internal.Util.UTF_8;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ResponseBody implements Closeable {
   /** Multiple calls to {@link #charStream()} must return the same instance. */
   private Reader reader;

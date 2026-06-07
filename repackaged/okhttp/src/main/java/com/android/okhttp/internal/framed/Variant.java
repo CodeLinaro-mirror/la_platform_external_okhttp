@@ -20,8 +20,8 @@ import com.android.okhttp.Protocol;
 import com.android.okhttp.okio.BufferedSink;
 import com.android.okhttp.okio.BufferedSource;
 
-/** A version and dialect of the framed socket protocol. 
- * @hide This class is not part of the Android public SDK API*/
+/** A version and dialect of the framed socket protocol. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Variant {
 
   /** The protocol as selected using ALPN. */

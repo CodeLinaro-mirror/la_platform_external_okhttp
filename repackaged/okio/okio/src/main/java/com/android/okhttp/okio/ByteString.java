@@ -43,8 +43,8 @@ import static com.android.okhttp.okio.Util.checkOffsetAndCount;
  * to the mutable byte string, violating the immutable guarantee of this class. For this reason a
  * byte string's immutability guarantee cannot be relied upon for security in applets and other
  * environments that run both trusted and untrusted code in the same process.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ByteString implements Serializable, Comparable<ByteString> {
   static final char[] HEX_DIGITS =
       { '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f' };

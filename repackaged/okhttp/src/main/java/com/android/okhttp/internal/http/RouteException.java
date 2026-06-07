@@ -23,8 +23,8 @@ import java.lang.reflect.Method;
 /**
  * An exception thrown to indicate a problem connecting via a single Route. Multiple attempts may
  * have been made with alternative protocols, none of which were successful.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class RouteException extends Exception {
   private static final Method addSuppressedExceptionMethod;
   static {

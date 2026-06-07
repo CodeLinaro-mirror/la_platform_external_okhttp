@@ -32,8 +32,8 @@ import com.android.okhttp.okio.Timeout;
 
 import static com.android.okhttp.internal.framed.Settings.DEFAULT_INITIAL_WINDOW_SIZE;
 
-/** A logical bidirectional stream. 
- * @hide This class is not part of the Android public SDK API*/
+/** A logical bidirectional stream. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class FramedStream {
   // Internal state is guarded by this. No long-running or potentially
   // blocking operations are performed while the lock is held.

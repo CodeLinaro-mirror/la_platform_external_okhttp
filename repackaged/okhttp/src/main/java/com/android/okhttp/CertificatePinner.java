@@ -129,8 +129,8 @@ import static java.util.Collections.unmodifiableSet;
  *
  * @see <a href="https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning">
  *     OWASP: Certificate and Public Key Pinning</a>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class CertificatePinner {
   public static final CertificatePinner DEFAULT = new Builder().build();
 
@@ -232,8 +232,8 @@ public final class CertificatePinner {
     return Util.sha1(ByteString.of(x509Certificate.getPublicKey().getEncoded()));
   }
 
-  /** Builds a configured certificate pinner. 
-   * @hide This class is not part of the Android public SDK API*/
+  /** Builds a configured certificate pinner. */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static final class Builder {
     private final Map<String, Set<ByteString>> hostnameToPins = new LinkedHashMap<>();
 

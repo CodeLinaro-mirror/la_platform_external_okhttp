@@ -19,10 +19,8 @@ package com.android.okhttp;
 
 /**
  * Exposes nonpublic {@link ConnectionSpec} API for internal use by libcore.
- *
- * @hide
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ConnectionSpecs {
     /** uninstantiable */
     private ConnectionSpecs() {

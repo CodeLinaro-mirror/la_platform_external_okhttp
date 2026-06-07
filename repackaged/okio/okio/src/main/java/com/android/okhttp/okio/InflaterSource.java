@@ -24,8 +24,8 @@ import java.util.zip.Inflater;
 /**
  * A source that uses <a href="http://tools.ietf.org/html/rfc1951">DEFLATE</a>
  * to decompress data read from another source.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class InflaterSource implements Source {
   private final BufferedSource source;
   private final Inflater inflater;

@@ -26,8 +26,8 @@ import javax.net.ssl.X509TrustManager;
  * A index of trusted root certificates that exploits knowledge of Android implementation details.
  * This class is potentially much faster to initialize than {@link RealTrustRootIndex} because
  * it doesn't need to load and index trusted CA certificates.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class AndroidTrustRootIndex implements TrustRootIndex {
   private final X509TrustManager trustManager;
   private final Method findByIssuerAndSignatureMethod;

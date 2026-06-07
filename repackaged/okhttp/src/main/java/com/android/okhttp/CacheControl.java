@@ -11,8 +11,8 @@ import java.util.concurrent.TimeUnit;
  *
  * <p>See <a href="http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.9">RFC
  * 2616, 14.9</a>.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class CacheControl {
   /**
    * Cache control request directives that require network validation of
@@ -270,8 +270,8 @@ public final class CacheControl {
     return result.toString();
   }
 
-  /** Builds a {@code Cache-Control} request header. 
-   * @hide This class is not part of the Android public SDK API*/
+  /** Builds a {@code Cache-Control} request header. */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static final class Builder {
     boolean noCache;
     boolean noStore;

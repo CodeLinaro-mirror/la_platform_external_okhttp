@@ -46,6 +46,7 @@ import java.util.Map;
  * no knowledge of OkHttp internal classes at class resolution time and there are no internal
  * classes appearing on method signatures.
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 @SystemApi(client = MODULE_LIBRARIES)
 @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
 public final class AndroidResponseCacheAdapter {
