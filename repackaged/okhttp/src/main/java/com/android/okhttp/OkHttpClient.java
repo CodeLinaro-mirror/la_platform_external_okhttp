@@ -50,8 +50,8 @@ import javax.net.ssl.SSLSocketFactory;
  * to concurrently open new connections. If required, threads can call
  * {@link #clone()} to make a shallow copy of the OkHttpClient that can be
  * safely modified with further configuration changes.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OkHttpClient implements Cloneable {
   @android.compat.annotation.UnsupportedAppUsage
   private static final List<Protocol> DEFAULT_PROTOCOLS = Util.immutableList(

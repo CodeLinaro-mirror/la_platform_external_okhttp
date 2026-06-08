@@ -21,8 +21,8 @@ import java.util.TreeSet;
 import static com.android.okhttp.internal.Util.equal;
 import static java.net.HttpURLConnection.HTTP_PROXY_AUTH;
 
-/** Headers and utilities for internal use by OkHttp. 
- * @hide This class is not part of the Android public SDK API*/
+/** Headers and utilities for internal use by OkHttp. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class OkHeaders {
   private static final Comparator<String> FIELD_NAME_COMPARATOR = new Comparator<String>() {
     // @FindBugsSuppressWarnings("ES_COMPARING_PARAMETER_STRING_WITH_EQ")

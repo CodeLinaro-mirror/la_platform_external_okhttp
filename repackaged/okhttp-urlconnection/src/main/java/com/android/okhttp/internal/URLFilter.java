@@ -22,8 +22,8 @@ import java.net.URL;
  * Request filter based on the request's URL.
  *
  * @deprecated use {@link okhttp3.Interceptor} for non-HttpURLConnection filtering.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface URLFilter {
   /**
    * Check whether request to the provided URL is permitted to be issued.

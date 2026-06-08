@@ -17,9 +17,7 @@
 
 package com.android.okhttp.internal.http;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class HeaderParser {
   /**
    * Returns the next index in {@code input} at or after {@code pos} that

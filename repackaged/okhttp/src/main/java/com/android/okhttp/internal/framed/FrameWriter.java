@@ -22,8 +22,8 @@ import java.io.IOException;
 import java.util.List;
 import com.android.okhttp.okio.Buffer;
 
-/** Writes transport frames for SPDY/3 or HTTP/2. 
- * @hide This class is not part of the Android public SDK API*/
+/** Writes transport frames for SPDY/3 or HTTP/2. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface FrameWriter extends Closeable {
   /** HTTP/2 only. */
   void connectionPreface() throws IOException;

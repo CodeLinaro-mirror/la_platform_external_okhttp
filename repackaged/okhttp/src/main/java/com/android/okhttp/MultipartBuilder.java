@@ -28,8 +28,8 @@ import com.android.okhttp.okio.ByteString;
 /**
  * Fluent API to build <a href="http://www.ietf.org/rfc/rfc2387.txt">RFC
  * 2387</a>-compliant request bodies.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class MultipartBuilder {
   /**
    * The "mixed" subtype of "multipart" is intended for use when the body

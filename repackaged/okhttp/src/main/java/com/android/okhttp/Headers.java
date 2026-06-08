@@ -45,8 +45,8 @@ import java.util.TreeSet;
  *
  * <p>Instances of this class are immutable. Use {@link Builder} to create
  * instances.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Headers {
   private final String[] namesAndValues;
 
@@ -213,9 +213,7 @@ public final class Headers {
     return new Headers(namesAndValues);
   }
 
-  /**
-   * @hide This class is not part of the Android public SDK API
-   */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static final class Builder {
     private final List<String> namesAndValues = new ArrayList<>(20);
 

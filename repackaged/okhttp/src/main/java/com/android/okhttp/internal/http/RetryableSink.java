@@ -29,8 +29,8 @@ import static com.android.okhttp.internal.Util.checkOffsetAndCount;
  * An HTTP request body that's completely buffered in memory. This allows
  * the post body to be transparently re-sent if the HTTP request must be
  * sent multiple times.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class RetryableSink implements Sink {
   private boolean closed;
   private final int limit;

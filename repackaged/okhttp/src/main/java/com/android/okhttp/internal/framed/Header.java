@@ -3,8 +3,8 @@ package com.android.okhttp.internal.framed;
 
 import com.android.okhttp.okio.ByteString;
 
-/** HTTP header: the name is an ASCII string, but the value can be UTF-8. 
- * @hide This class is not part of the Android public SDK API*/
+/** HTTP header: the name is an ASCII string, but the value can be UTF-8. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Header {
   // Special header names defined in the SPDY and HTTP/2 specs.
   public static final ByteString RESPONSE_STATUS = ByteString.encodeUtf8(":status");

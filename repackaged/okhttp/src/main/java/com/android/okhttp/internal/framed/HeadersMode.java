@@ -16,9 +16,7 @@
  */
 package com.android.okhttp.internal.framed;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public enum HeadersMode {
   SPDY_SYN_STREAM,
   SPDY_REPLY,

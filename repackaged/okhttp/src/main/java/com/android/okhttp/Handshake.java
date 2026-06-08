@@ -32,8 +32,8 @@ import javax.net.ssl.SSLSession;
  *
  * <p>This value object describes a completed handshake. Use {@link
  * javax.net.ssl.SSLSocketFactory} to set policy for new handshakes.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Handshake {
   private final String cipherSuite;
   private final List<Certificate> peerCertificates;

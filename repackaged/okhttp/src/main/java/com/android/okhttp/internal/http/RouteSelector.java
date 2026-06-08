@@ -35,8 +35,8 @@ import java.util.NoSuchElementException;
  * Selects routes to connect to an origin server. Each connection requires a
  * choice of proxy server, IP address, and TLS mode. Connections may also be
  * recycled.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class RouteSelector {
   private final Address address;
   private final RouteDatabase routeDatabase;

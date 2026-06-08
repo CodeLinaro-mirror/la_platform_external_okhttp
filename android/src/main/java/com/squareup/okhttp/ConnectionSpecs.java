@@ -18,8 +18,6 @@ package com.squareup.okhttp;
 
 /**
  * Exposes nonpublic {@link ConnectionSpec} API for internal use by libcore.
- *
- * @hide
  */
 public class ConnectionSpecs {
     /** uninstantiable */

@@ -24,8 +24,6 @@ import java.net.URL;
 
 /**
  * Exposes nonpublic {@link OkUrlFactory} API for internal use by libcore.
- *
- * @hide
  */
 public class OkUrlFactories {
 

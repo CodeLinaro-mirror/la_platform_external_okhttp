@@ -21,8 +21,8 @@ import java.io.IOException;
 /**
  * Indicates a problem with interpreting a request. It may indicate there was a problem with the
  * request itself, or the environment being used to interpret the request (network failure, etc.).
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class RequestException extends Exception {
 
   public RequestException(IOException cause) {

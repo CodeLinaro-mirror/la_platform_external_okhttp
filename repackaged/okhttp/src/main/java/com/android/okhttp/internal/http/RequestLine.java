@@ -6,9 +6,7 @@ import com.android.okhttp.Request;
 import java.net.HttpURLConnection;
 import java.net.Proxy;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class RequestLine {
   private RequestLine() {
   }

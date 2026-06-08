@@ -31,8 +31,8 @@ import java.net.Proxy;
  *       server may return multiple IP addresses to attempt.
  * </ul>
  * Each route is a specific selection of these options.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Route {
   final Address address;
   final Proxy proxy;

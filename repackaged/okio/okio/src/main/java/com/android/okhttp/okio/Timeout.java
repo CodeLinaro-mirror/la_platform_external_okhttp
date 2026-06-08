@@ -39,8 +39,8 @@ import java.util.concurrent.TimeUnit;
  * composed of one or more operations. Use deadlines to set an upper bound on
  * the time invested on a job. For example, a battery-conscious app may limit
  * how much time it spends preloading content.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Timeout {
   /**
    * An empty timeout that neither tracks nor detects timeouts. Use this when

@@ -21,8 +21,8 @@ import javax.net.ssl.SSLSocket;
 /**
  * Versions of TLS that can be offered when negotiating a secure socket. See
  * {@link SSLSocket#setEnabledProtocols}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public enum TlsVersion {
   TLS_1_3("TLSv1.3"), // 2019.
   TLS_1_2("TLSv1.2"), // 2008.

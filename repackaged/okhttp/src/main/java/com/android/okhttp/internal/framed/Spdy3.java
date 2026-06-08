@@ -33,8 +33,8 @@ import com.android.okhttp.okio.Okio;
 /**
  * Read and write spdy/3.1 frames.
  * http://www.chromium.org/spdy/spdy-protocol/spdy-protocol-draft3-1
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Spdy3 implements Variant {
 
   @Override public Protocol getProtocol() {

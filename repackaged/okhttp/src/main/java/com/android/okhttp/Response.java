@@ -33,8 +33,8 @@ import static java.net.HttpURLConnection.HTTP_UNAUTHORIZED;
  * An HTTP response. Instances of this class are not immutable: the response
  * body is a one-shot value that may be consumed only once. All other properties
  * are immutable.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Response {
   private final Request request;
   @android.compat.annotation.UnsupportedAppUsage
@@ -225,9 +225,7 @@ public final class Response {
         + '}';
   }
 
-  /**
-   * @hide This class is not part of the Android public SDK API
-   */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static class Builder {
     private Request request;
     private Protocol protocol;

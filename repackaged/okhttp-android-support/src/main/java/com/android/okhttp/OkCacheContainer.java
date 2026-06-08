@@ -19,8 +19,8 @@ package com.android.okhttp;
 /**
  * An interface that allows OkHttp to detect that a {@link java.net.ResponseCache} contains a
  * {@link Cache}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface OkCacheContainer {
   Cache getCache();
 }

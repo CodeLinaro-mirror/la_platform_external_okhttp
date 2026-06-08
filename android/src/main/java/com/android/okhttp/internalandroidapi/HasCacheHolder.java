@@ -18,6 +18,7 @@ package com.android.okhttp.internalandroidapi;
 
 import static android.annotation.SystemApi.Client.MODULE_LIBRARIES;
 
+import android.annotation.Hide;
 import android.annotation.SystemApi;
 
 import libcore.util.NonNull;
@@ -64,8 +65,8 @@ public interface HasCacheHolder {
 
         /**
          * Returns the underlying {@link Cache} object.
-         * @hide
          */
+        @Hide
         public Cache getCache() {
             return okHttpCache;
         }

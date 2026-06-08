@@ -85,8 +85,8 @@ import com.android.okhttp.okio.Timeout;
  * an error occurs while writing a cache value, the edit will fail silently.
  * Callers should handle other problems by catching {@code IOException} and
  * responding appropriately.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class DiskLruCache implements Closeable {
   static final String JOURNAL_FILE = "journal";
   static final String JOURNAL_FILE_TEMP = "journal.tmp";
@@ -764,8 +764,8 @@ public final class DiskLruCache implements Closeable {
     };
   }
 
-  /** A snapshot of the values for an entry. 
-   * @hide This class is not part of the Android public SDK API*/
+  /** A snapshot of the values for an entry. */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public final class Snapshot implements Closeable {
     private final String key;
     private final long sequenceNumber;
@@ -825,8 +825,8 @@ public final class DiskLruCache implements Closeable {
     }
   };
 
-  /** Edits the values for an entry. 
-   * @hide This class is not part of the Android public SDK API*/
+  /** Edits the values for an entry. */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public final class Editor {
     private final Entry entry;
     private final boolean[] written;

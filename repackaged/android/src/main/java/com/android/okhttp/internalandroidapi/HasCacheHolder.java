@@ -19,6 +19,7 @@ package com.android.okhttp.internalandroidapi;
 
 import static android.annotation.SystemApi.Client.MODULE_LIBRARIES;
 
+import android.annotation.Hide;
 import android.annotation.SystemApi;
 
 import libcore.util.NonNull;
@@ -30,6 +31,7 @@ import java.io.File;
 /**
  * An interface used to indicate a class can return a {@link CacheHolder} object.
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 @SystemApi(client = MODULE_LIBRARIES)
 @libcore.api.CorePlatformApi(status = libcore.api.CorePlatformApi.Status.STABLE)
 public interface HasCacheHolder {
@@ -65,8 +67,8 @@ public interface HasCacheHolder {
 
         /**
          * Returns the underlying {@link Cache} object.
-         * @hide
          */
+        @Hide
         public Cache getCache() {
             return okHttpCache;
         }

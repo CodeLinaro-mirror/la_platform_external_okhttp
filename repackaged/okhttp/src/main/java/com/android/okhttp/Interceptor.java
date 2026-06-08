@@ -22,8 +22,8 @@ import java.io.IOException;
  * Observes, modifies, and potentially short-circuits requests going out and the corresponding
  * requests coming back in. Typically interceptors will be used to add, remove, or transform headers
  * on the request or response.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Interceptor {
   Response intercept(Chain chain) throws IOException;
 

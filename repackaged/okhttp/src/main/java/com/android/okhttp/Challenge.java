@@ -18,8 +18,8 @@ package com.android.okhttp;
 
 import static com.android.okhttp.internal.Util.equal;
 
-/** An RFC 2617 challenge. 
- * @hide This class is not part of the Android public SDK API*/
+/** An RFC 2617 challenge. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Challenge {
   private final String scheme;
   private final String realm;

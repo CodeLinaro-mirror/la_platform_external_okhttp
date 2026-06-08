@@ -23,9 +23,7 @@ import com.android.okhttp.ResponseBody;
 import java.io.IOException;
 import com.android.okhttp.okio.Sink;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface HttpStream {
   /**
    * The timeout to use while discarding a stream of input data. Since this is

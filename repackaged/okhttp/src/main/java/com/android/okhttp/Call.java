@@ -32,8 +32,8 @@ import static com.android.okhttp.internal.http.HttpEngine.MAX_FOLLOW_UPS;
  * A call is a request that has been prepared for execution. A call can be
  * canceled. As this object represents a single request/response pair (stream),
  * it cannot be executed twice.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Call {
   private final OkHttpClient client;
 

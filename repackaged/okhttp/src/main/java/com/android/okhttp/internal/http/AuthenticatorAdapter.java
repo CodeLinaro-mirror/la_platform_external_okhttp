@@ -30,8 +30,8 @@ import java.net.PasswordAuthentication;
 import java.net.Proxy;
 import java.util.List;
 
-/** Adapts {@link java.net.Authenticator} to {@link com.android.okhttp.Authenticator}. 
- * @hide This class is not part of the Android public SDK API*/
+/** Adapts {@link java.net.Authenticator} to {@link com.android.okhttp.Authenticator}. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class AuthenticatorAdapter implements Authenticator {
   /** Uses the global authenticator to get the password. */
   public static final Authenticator INSTANCE = new AuthenticatorAdapter();

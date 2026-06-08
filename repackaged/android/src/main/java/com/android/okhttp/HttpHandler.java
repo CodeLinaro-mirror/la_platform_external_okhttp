@@ -35,9 +35,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class HttpHandler extends URLStreamHandler {
 
     private final static List<ConnectionSpec> CLEARTEXT_ONLY =

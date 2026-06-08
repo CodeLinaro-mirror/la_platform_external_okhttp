@@ -39,8 +39,8 @@ import static com.android.okhttp.okio.ByteString.EMPTY;
  * {@link Settings#getMaxFrameSize frame size setting} to the peer. Hence, we
  * expect all frames to have a max length of {@link #INITIAL_MAX_FRAME_SIZE}.
  * <p>http://tools.ietf.org/html/draft-ietf-httpbis-http2-17
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Http2 implements Variant {
   private static final Logger logger = Logger.getLogger(FrameLogger.class.getName());
 

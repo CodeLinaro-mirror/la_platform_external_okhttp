@@ -29,8 +29,8 @@ import static java.lang.Integer.MAX_VALUE;
  *
  * <p>See also <a href="https://android.googlesource.com/platform/external/conscrypt/+/master/src/main/java/org/conscrypt/NativeCrypto.java">NativeCrypto.java</a>
  * from conscrypt, which lists the cipher suites supported by Android.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public enum CipherSuite {
   // Last updated 2014-11-11 using cipher suites from Android 21 and Java 8.
 

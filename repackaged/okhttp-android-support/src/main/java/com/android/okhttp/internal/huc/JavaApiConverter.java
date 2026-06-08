@@ -54,8 +54,8 @@ import com.android.okhttp.okio.Sink;
 
 /**
  * Helper methods that convert between Java and OkHttp representations.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class JavaApiConverter {
   private static final RequestBody EMPTY_REQUEST_BODY = RequestBody.create(null, new byte[0]);
 

@@ -35,8 +35,8 @@ import javax.net.ssl.SSLSocket;
  * Escalate internal APIs in {@code com.squareup.okhttp} so they can be used
  * from OkHttp's implementation packages. The only implementation of this
  * interface is in {@link com.android.okhttp.OkHttpClient}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class Internal {
   public static final Logger logger = Logger.getLogger(OkHttpClient.class.getName());
 

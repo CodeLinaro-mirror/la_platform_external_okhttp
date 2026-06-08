@@ -18,8 +18,8 @@ package com.android.okhttp.okio;
 
 import java.io.IOException;
 
-/** A {@link Source} which forwards calls to another. Useful for subclassing. 
- * @hide This class is not part of the Android public SDK API*/
+/** A {@link Source} which forwards calls to another. Useful for subclassing. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ForwardingSource implements Source {
   private final Source delegate;
 

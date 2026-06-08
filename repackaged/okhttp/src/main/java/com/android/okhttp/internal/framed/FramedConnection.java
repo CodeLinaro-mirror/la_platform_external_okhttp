@@ -52,8 +52,8 @@ import static com.android.okhttp.internal.framed.Settings.DEFAULT_INITIAL_WINDOW
  * completed before the method returns. This is typical for Java but atypical
  * for SPDY. This is motivated by exception transparency: an IOException that
  * was triggered by a certain caller can be caught and handled by that caller.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class FramedConnection implements Closeable {
 
   // Internal state of this connection is guarded by 'this'. No blocking
@@ -534,9 +534,7 @@ public final class FramedConnection implements Closeable {
     }
   }
 
-  /**
-   * @hide This class is not part of the Android public SDK API
-   */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static class Builder {
     private Socket socket;
     private String hostName;
@@ -916,8 +914,8 @@ public final class FramedConnection implements Closeable {
     });
   }
 
-  /** Listener of streams and settings initiated by the peer. 
-   * @hide This class is not part of the Android public SDK API*/
+  /** Listener of streams and settings initiated by the peer. */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public abstract static class Listener {
     public static final Listener REFUSE_INCOMING_STREAMS = new Listener() {
       @Override public void onStream(FramedStream stream) throws IOException {

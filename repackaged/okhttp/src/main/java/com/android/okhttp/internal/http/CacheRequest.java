@@ -19,9 +19,7 @@ package com.android.okhttp.internal.http;
 import java.io.IOException;
 import com.android.okhttp.okio.Sink;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface CacheRequest {
   Sink body() throws IOException;
   void abort();

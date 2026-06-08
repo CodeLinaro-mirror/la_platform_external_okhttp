@@ -31,8 +31,8 @@ import java.util.Map;
 /**
  * A class provided for use by Android so that it can continue supporting a {@link ResponseCache}
  * with stats.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AndroidShimResponseCache extends ResponseCache {
 
   private final Cache delegate;

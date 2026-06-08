@@ -37,8 +37,8 @@ import java.io.InterruptedIOException;
  * timeouts, and {@link #exit} afterwards. The return value of {@link #exit}
  * indicates whether a timeout was triggered. Note that the call to {@link
  * #timedOut} is asynchronous, and may be called after {@link #exit}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AsyncTimeout extends Timeout {
   /**
    * The watchdog thread processes a linked list of pending timeouts, sorted in

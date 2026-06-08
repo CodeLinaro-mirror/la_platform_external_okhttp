@@ -29,8 +29,8 @@ import static java.util.concurrent.TimeUnit.SECONDS;
  * <p>Selecting a cache strategy may add conditions to the request (like the
  * "If-Modified-Since" header for conditional GETs) or warnings to the cached
  * response (if the cached data is potentially stale).
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class CacheStrategy {
   /** The request to send on the network, or null if this call doesn't use the network. */
   public final Request networkRequest;
@@ -87,9 +87,7 @@ public final class CacheStrategy {
     return !response.cacheControl().noStore() && !request.cacheControl().noStore();
   }
 
-  /**
-   * @hide This class is not part of the Android public SDK API
-   */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static class Factory {
     final long nowMillis;
     final Request request;

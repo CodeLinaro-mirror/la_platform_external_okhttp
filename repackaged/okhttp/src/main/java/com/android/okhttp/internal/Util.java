@@ -40,8 +40,8 @@ import com.android.okhttp.okio.Buffer;
 import com.android.okhttp.okio.ByteString;
 import com.android.okhttp.okio.Source;
 
-/** Junk drawer of utility methods. 
- * @hide This class is not part of the Android public SDK API*/
+/** Junk drawer of utility methods. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Util {
   @android.compat.annotation.UnsupportedAppUsage
   public static final byte[] EMPTY_BYTE_ARRAY = new byte[0];

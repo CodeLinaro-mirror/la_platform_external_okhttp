@@ -59,8 +59,8 @@ import java.io.IOException;
  * Use {@link Okio#source} to adapt an {@code InputStream} to a source. Use
  * {@link BufferedSource#inputStream} to adapt a source to an {@code
  * InputStream}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Source extends Closeable {
   /**
    * Removes at least 1, and up to {@code byteCount} bytes from this and appends

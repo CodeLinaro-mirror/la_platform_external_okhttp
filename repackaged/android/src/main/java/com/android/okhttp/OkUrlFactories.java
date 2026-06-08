@@ -25,10 +25,8 @@ import java.net.URL;
 
 /**
  * Exposes nonpublic {@link OkUrlFactory} API for internal use by libcore.
- *
- * @hide
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OkUrlFactories {
 
     /** uninstantiable */

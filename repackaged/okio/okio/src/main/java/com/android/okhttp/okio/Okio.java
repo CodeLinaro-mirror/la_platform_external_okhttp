@@ -31,8 +31,8 @@ import java.util.logging.Logger;
 
 import static com.android.okhttp.okio.Util.checkOffsetAndCount;
 
-/** Essential APIs for working with Okio. 
- * @hide This class is not part of the Android public SDK API*/
+/** Essential APIs for working with Okio. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Okio {
   private static final Logger logger = Logger.getLogger(Okio.class.getName());
 

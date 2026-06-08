@@ -38,8 +38,8 @@ import com.android.okhttp.okio.BufferedSource;
  *
  * <p>Return true to request cancellation of a pushed stream.  Note that this
  * does not guarantee future frames won't arrive on the stream ID.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface PushObserver {
   /**
    * Describes the request that the server intends to push a response for.

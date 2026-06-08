@@ -25,8 +25,8 @@ import java.util.List;
 /**
  * An HTTP request. Instances of this class are immutable if their {@link #body}
  * is null or itself immutable.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Request {
   @android.compat.annotation.UnsupportedAppUsage
   private final HttpUrl url;
@@ -122,9 +122,7 @@ public final class Request {
         + '}';
   }
 
-  /**
-   * @hide This class is not part of the Android public SDK API
-   */
+  @android.annotation.Hide // This class is not part of the Android public SDK API
   public static class Builder {
     private HttpUrl url;
     private String method;

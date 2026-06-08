@@ -25,9 +25,7 @@ import com.android.okhttp.okio.ByteString;
 import com.android.okhttp.okio.Okio;
 import com.android.okhttp.okio.Source;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class RequestBody {
   /** Returns the Content-Type header for this body. */
   public abstract MediaType contentType();

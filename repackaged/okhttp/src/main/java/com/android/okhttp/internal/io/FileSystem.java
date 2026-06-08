@@ -37,8 +37,8 @@ import com.android.okhttp.okio.Source;
  * It lacks important features like file watching, metadata, permissions, and disk space
  * information. In exchange for these limitations, this interface is easier to implement and works
  * on all versions of Java and Android.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface FileSystem {
   /** The host machine's local file system. */
   FileSystem SYSTEM = new FileSystem() {

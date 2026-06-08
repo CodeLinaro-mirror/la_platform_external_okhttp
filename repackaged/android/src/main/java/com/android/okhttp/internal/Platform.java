@@ -42,9 +42,9 @@ import com.android.okhttp.okio.Buffer;
 
 /**
  * Access to proprietary Android APIs. Avoids use of reflection where possible.
- * @hide This class is not part of the Android public SDK API
  */
 // only tests should extend this class
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Platform {
     private static final AtomicReference<Platform> INSTANCE_HOLDER
             = new AtomicReference<>(new Platform());

@@ -21,9 +21,7 @@ import com.android.okhttp.MediaType;
 import com.android.okhttp.ResponseBody;
 import com.android.okhttp.okio.BufferedSource;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class RealResponseBody extends ResponseBody {
   private final Headers headers;
   private final BufferedSource source;

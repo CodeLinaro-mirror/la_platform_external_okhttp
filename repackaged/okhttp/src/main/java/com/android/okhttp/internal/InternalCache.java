@@ -25,8 +25,8 @@ import java.io.IOException;
 /**
  * OkHttp's internal cache interface. Applications shouldn't implement this:
  * instead use {@link com.android.okhttp.Cache}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface InternalCache {
   Response get(Request request) throws IOException;
 

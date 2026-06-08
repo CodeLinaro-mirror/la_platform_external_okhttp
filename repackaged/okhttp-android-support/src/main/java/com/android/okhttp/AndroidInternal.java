@@ -26,8 +26,8 @@ import java.net.ResponseCache;
  * Back doors to enable the use of OkHttp within the Android platform libraries. OkHttp is used to
  * provide the default {@link java.net.HttpURLConnection} / {@link javax.net.ssl.HttpsURLConnection}
  * implementation including support for a custom {@link ResponseCache}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AndroidInternal {
 
   private AndroidInternal() {

@@ -25,8 +25,8 @@ import libcore.net.event.NetworkEventListener;
  * A provider of the shared Android {@link ConnectionPool}. This class is aware of network
  * configuration change events: When the network configuration changes the pool object is discarded
  * and a later calls to {@link #get()} will return a new pool.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ConfigAwareConnectionPool {
 
   private static final long CONNECTION_POOL_DEFAULT_KEEP_ALIVE_DURATION_MS = 5 * 60 * 1000; // 5 min

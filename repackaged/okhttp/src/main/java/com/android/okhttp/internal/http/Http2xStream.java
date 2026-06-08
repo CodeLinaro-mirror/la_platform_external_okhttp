@@ -49,8 +49,8 @@ import static com.android.okhttp.internal.framed.Header.TARGET_PATH;
 import static com.android.okhttp.internal.framed.Header.TARGET_SCHEME;
 import static com.android.okhttp.internal.framed.Header.VERSION;
 
-/** An HTTP stream for HTTP/2 and SPDY. 
- * @hide This class is not part of the Android public SDK API*/
+/** An HTTP stream for HTTP/2 and SPDY. */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Http2xStream implements HttpStream {
   private static final ByteString CONNECTION = ByteString.encodeUtf8("connection");
   private static final ByteString HOST = ByteString.encodeUtf8("host");
