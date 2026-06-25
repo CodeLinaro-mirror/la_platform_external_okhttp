@@ -147,6 +147,7 @@ java_library {
         "//art/build/sdk",
         "//external/robolectric-shadows",
         "//external/robolectric",
+        "//frameworks/base/ravenwood",
     ],
     static_libs: [
         "okhttp",
