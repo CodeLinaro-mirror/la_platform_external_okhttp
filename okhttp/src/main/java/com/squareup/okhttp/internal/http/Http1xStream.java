@@ -59,6 +59,8 @@ import static java.util.concurrent.TimeUnit.MILLISECONDS;
  * closing that source.
  */
 public final class Http1xStream implements HttpStream {
+  private static final long HEADER_LIMIT = 256 * 1024;
+
   private static final int STATE_IDLE = 0; // Idle connections are ready to write request headers.
   private static final int STATE_OPEN_REQUEST_BODY = 1;
   private static final int STATE_WRITING_REQUEST_BODY = 2;
@@ -73,6 +75,7 @@ public final class Http1xStream implements HttpStream {
   private final BufferedSink sink;
   private HttpEngine httpEngine;
   private int state = STATE_IDLE;
+  private long headerLimit = HEADER_LIMIT;
 
   public Http1xStream(StreamAllocation streamAllocation, BufferedSource source, BufferedSink sink) {
     this.streamAllocation = streamAllocation;
@@ -183,7 +186,7 @@ public final class Http1xStream implements HttpStream {
 
     try {
       while (true) {
-        StatusLine statusLine = StatusLine.parse(source.readUtf8LineStrict());
+        StatusLine statusLine = StatusLine.parse(readLine());
 
         Response.Builder responseBuilder = new Response.Builder()
             .protocol(statusLine.protocol)
@@ -204,11 +207,21 @@ public final class Http1xStream implements HttpStream {
     }
   }
 
+  /** Reads a line bounded by the remaining HEADER_LIMIT budget. */
+  private String readLine() throws IOException {
+    String line = source.readUtf8LineStrict();
+    headerLimit -= line.length();
+    if (headerLimit < 0) {
+      throw new ProtocolException("header length exceeded limit");
+    }
+    return line;
+  }
+
   /** Reads headers or trailers. */
   public Headers readHeaders() throws IOException {
     Headers.Builder headers = new Headers.Builder();
     // parse the result headers until the first blank line
-    for (String line; (line = source.readUtf8LineStrict()).length() != 0; ) {
+    for (String line; (line = readLine()).length() != 0; ) {
       Internal.instance.addLenient(headers, line);
     }
     return headers.build();
@@ -448,11 +461,11 @@ public final class Http1xStream implements HttpStream {
     private void readChunkSize() throws IOException {
       // Read the suffix of the previous chunk.
       if (bytesRemainingInChunk != NO_CHUNK_YET) {
-        source.readUtf8LineStrict();
+        readLine();
       }
       try {
         bytesRemainingInChunk = source.readHexadecimalUnsignedLong();
-        String extensions = source.readUtf8LineStrict().trim();
+        String extensions = readLine().trim();
         if (bytesRemainingInChunk < 0 || (!extensions.isEmpty() && !extensions.startsWith(";"))) {
           throw new ProtocolException("expected chunk size and optional extensions but was \""
               + bytesRemainingInChunk + extensions + "\"");

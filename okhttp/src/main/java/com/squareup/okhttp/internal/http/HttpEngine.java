@@ -949,6 +949,8 @@ public final class HttpEngine {
         // way to retain them.
         if (!sameConnection(url)) {
           requestBuilder.removeHeader("Authorization");
+          requestBuilder.removeHeader("Cookie");
+          requestBuilder.removeHeader("Proxy-Authorization");
         }
 
         return requestBuilder.url(url).build();
